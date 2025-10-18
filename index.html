@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="output.css">
+    <link href="https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic" rel="stylesheet" />
+    <title>Shortly</title>
+</head>
+<body class="font-Poppins flex flex-col">
+    <div class="container px-7 mx-auto lg:px-9 overflow-hidden">
+        <!-- Navbar -->
+        <nav class="w-full flex items-center justify-between mt-9">
+            <div class="flex gap-7 items-center" >
+                <img src="images/logo.svg" alt="">
+
+                <!-- Desktop Links -->
+                <div class=" gap-3 hidden lg:flex">
+                    <a href="#" class="font-semibold grey hover:blackish-text duration-200 transition-all">Features</a>
+                    <a href="#" class="font-semibold grey hover:blackish-text duration-200 transition-all">Pricing</a>
+                    <a href="#" class="font-semibold grey hover:blackish-text duration-200 transition-all">Resources</a>
+                </div>
+            </div>
+
+            <!-- Desktop Buttons (Login and Sign Up) -->
+            <div class=" gap-3 hidden md:flex ml-auto">
+                <button class="hover:underline grey font-semibold duration-200 ease-in-out">Login</button>
+                <button class="teal-btn px-4 py-1 rounded-full ">Sign Up</button>
+            </div>
+
+            <!-- Mobile NavBar Icon-->
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="gray" class="hamburger w-10 hover:cursor-pointer md:hidden">
+                <path strokeLinecap="round" strokeLinejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+            </svg>
+
+            <!-- Mobile Navbar -->
+            <div class="mobileNav hamburger absolute top-24 left-0 right-0 mx-auto flex flex-col items-center text-center gap-8 w-[87%] font-semibold text-white bg-[#3A3053] py-10 px-7 rounded-lg text-xl transition-all duration-300 ease-in-out transform -translate-x-full opacity-0 z-50">
+                <a href="#" class="hamburger nav w-full hover:text-[#2BD1CE]">Features</a>
+                <a href="#" class="hamburger nav w-full hover:text-[#2BD1CE]">Pricing</a>
+                <a href="#" class="hamburger nav w-full hover:text-[#2BD1CE]">Resources</a>
+
+                <!-- Divider Line -->
+                <div class="h-[0.1px] bg-gray-400 w-full hover:text-[#2BD1CE] mx-auto hamburger my-1">
+                    <h3> </h3>
+                </div>
+
+                <a href="#" class="w-full hover:text-[#2BD1CE] hamburger">Login</a>
+                <a href="#" class="hamburger teal-btn w-full hover:text-[#3A3053] text-center rounded-full py-3">Sign Up</a>
+            </div>
+        </nav>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="overflow-hidden flex flex-col lg:flex-row-reverse lg:items-center">
+        <!-- Hero Image Div -->
+        <div class="mt-5 lg:mt-14 lg:w-[30%] ">
+            <img src="images/illustration-working.svg" alt="" class="w-[130%] translate-x-[5%] max-w-none lg:translate-x-0 lg:w-[]">
+        </div>
+
+        <!-- Text Div -->
+        <div class="container text-center px-7 ml-auto mt-7 font-bold lg:px-9 lg:text-left lg:mr-auto lg:mx-0 lg:w-[50%]">
+            <h3 class="text-[2.5rem] leading-[2.7rem] blackish-text mb-3 lg:text-[3rem]">More than Just shorter links</h3>
+            <p class="grey font-medium">Build your brand's recognition and get detailed insights on how your links are performing.</p>
+            <button class="teal-btn py-3 px-10 rounded-full mt-6">Get Started</button>
+        </div>
+    </section>    
+
+
+
+
+
+
+
+
+    <script src="index.js"></script>
+</body>
+</html>

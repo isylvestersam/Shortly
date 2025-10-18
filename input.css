@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+    .teal-btn {
+        @apply bg-[#2BD1CE] text-white hover:bg-[#97E1DE] font-semibold 
+    }
+    .blackish-text {
+        @apply text-[#34313D]
+    }
+    .grey {
+        @apply text-[#9C9BA1]
+    }
+}
